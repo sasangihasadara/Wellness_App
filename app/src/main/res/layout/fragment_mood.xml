@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/mood_today"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="18sp" />
+
+    <!-- Emoji row (no delete bucket here) -->
+    <LinearLayout
+        android:id="@+id/emojiRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/emoji1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😊"
+            android:textSize="28sp"
+            android:padding="6dp" />
+
+        <TextView
+            android:id="@+id/emoji2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😐"
+            android:textSize="28sp"
+            android:padding="6dp" />
+
+        <TextView
+            android:id="@+id/emoji3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😢"
+            android:textSize="28sp"
+            android:padding="6dp" />
+
+        <TextView
+            android:id="@+id/emoji4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😡"
+            android:textSize="28sp"
+            android:padding="6dp" />
+
+        <TextView
+            android:id="@+id/emoji5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="😴"
+            android:textSize="28sp"
+            android:padding="6dp"/>
+    </LinearLayout>
+
+    <!-- This week + Share button -->
+    <LinearLayout
+        android:id="@+id/weekRow"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:id="@+id/tvWeekEmoji"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/this_week_default"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnShare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/share_mood_summary" />
+    </LinearLayout>
+
+    <!-- Button to open graph screen -->
+    <Button
+        android:id="@+id/btnViewGraph"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="View Weekly Mood Graph"
+        android:backgroundTint="#2196F3"
+        android:textColor="#FFFFFF" />
+
+    <!-- Mood list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMood"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

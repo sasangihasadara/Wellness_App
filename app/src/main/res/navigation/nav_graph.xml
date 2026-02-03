@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/splashFragment">
+
+    <!-- Splash Screen -->
+    <fragment
+        android:id="@+id/splashFragment"
+        android:name="com.example.myapplication.ui.extra.SplashFragment"
+        android:label="Splash">
+
+        <action
+            android:id="@+id/action_splash_to_on1"
+            app:destination="@id/onboarding1Fragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Onboarding 1 -->
+    <fragment
+        android:id="@+id/onboarding1Fragment"
+        android:name="com.example.myapplication.ui.extra.Onboarding1"
+        android:label="Onboarding 1">
+        <action
+            android:id="@+id/action_on1_to_on2"
+            app:destination="@id/onboarding2Fragment" />
+        <action
+            android:id="@+id/action_on1_to_login"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_on1_to_tabs"
+            app:destination="@id/habitsFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Onboarding 2 -->
+    <fragment
+        android:id="@+id/onboarding2Fragment"
+        android:name="com.example.myapplication.ui.extra.Onboarding2"
+        android:label="Onboarding 2">
+        <action
+            android:id="@+id/action_on2_to_on3"
+            app:destination="@id/onboarding3Fragment" />
+        <action
+            android:id="@+id/action_on2_to_login"
+            app:destination="@id/loginFragment" />
+        <action
+            android:id="@+id/action_on2_to_tabs"
+            app:destination="@id/habitsFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <!-- Onboarding 3 -->
+    <fragment
+        android:id="@+id/onboarding3Fragment"
+        android:name="com.example.myapplication.ui.extra.Onboarding3Fragment"
+        android:label="Onboarding 3">
+        <action
+            android:id="@+id/action_on3_to_getStarted"
+            app:destination="@id/getStartedFragment" />
+        <action
+            android:id="@+id/action_on3_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <!-- Get Started -->
+    <fragment
+        android:id="@+id/getStartedFragment"
+        android:name="com.example.myapplication.ui.extra.GetStartedFragment"
+        android:label="Get Started">
+        <action
+            android:id="@+id/action_getStarted_to_login"
+            app:destination="@id/loginFragment" />
+    </fragment>
+
+    <!-- Login -->
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.myapplication.ui.extra.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_login_to_tabs"
+            app:destination="@id/habitsFragment"
+            app:popUpTo="@id/splashFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_login_to_changePassword"
+            app:destination="@id/changePasswordFragment" />
+    </fragment>
+
+    <!-- Change Password -->
+    <fragment
+        android:id="@+id/changePasswordFragment"
+        android:name="com.example.myapplication.ui.extra.ChangePasswordFragment"
+        android:label="Change Password" />
+
+    <!-- Profile -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.myapplication.ui.extra.ProfileFragment"
+        android:label="Profile" />
+
+    <!-- Tabs / Main Fragments -->
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.example.myapplication.ui.habits.HabitsFragment"
+        android:label="@string/tab_habits" />
+
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.example.myapplication.ui.mood.MoodFragment"
+        android:label="@string/tab_mood" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.myapplication.ui.settings.SettingsFragment"
+        android:label="@string/tab_settings" />
+
+</navigation>

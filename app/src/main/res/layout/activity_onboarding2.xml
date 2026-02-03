@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/secondary"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <!-- 🖼️ Top Image (60% of height) -->
+    <ImageView
+        android:id="@+id/ivOnboarding2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.6"
+        android:scaleType="centerInside"
+        android:src="@drawable/ob8"
+        android:contentDescription="@string/app_name" />
+
+    <!-- 🏷️ Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Build Healthy Habits"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:textColor="@color/textPrimary" />
+
+    <!-- 📝 Subtitle -->
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set goals, monitor progress, and stay consistent with ease."
+
+        android:gravity="center"
+        android:layout_marginTop="6dp"
+        android:textColor="@color/textSecondary" />
+
+    <!-- 🔽 Bottom Next Button -->
+    <Button
+        android:id="@+id/btnNextBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Next"
+        android:layout_marginTop="24dp"
+        android:layout_gravity="center_horizontal"
+        android:backgroundTint="@color/primary"
+        android:textColor="@android:color/white" />
+
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Buttons / accents -->
+    <color name="primary">#0EA5E9</color>
+
+    <!-- Brand/dark background (renamed to avoid clashing) -->
+    <color name="brandPrimary">#0C3A7E</color>
+
+    <!-- Secondary (hydration) -->
+    <color name="secondary">#B3E5FC</color>
+
+    <!-- Neutral background -->
+    <color name="bg">#FAFAFF</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1A1A</color>
+    <color name="textSecondary">#4B5563</color>
+
+    <!-- Misc -->
+    <color name="purple_500">#F40515</color>
+
+    <!-- Bottom nav tints -->
+    <color name="nav_item_selected">#01020B</color>
+    <color name="nav_item_unselected">#000000</color>
+
+    <!-- Tiles -->
+    <color name="boxHabits">#E8FFF4</color>
+    <color name="boxMood">#E9FFFB</color>
+    <color name="boxReminder">#FFF6E5</color>
+    <color name="boxProfile">#F3EEFF</color>
+    <color name="boxStroke">#E5E7EB</color>
+    <color name="boxIcon">#10B981</color>
+    <color name="boxText">#0B1630</color>
+
+    <!-- Status bar per tab -->
+    <color name="status_bar_appscreen">#0F172A</color>
+</resources>

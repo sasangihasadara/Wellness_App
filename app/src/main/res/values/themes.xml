@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.HabitFlow" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item><!--get started, add,edit, delete button-->
+        <item name="colorSecondary">#0EA5E9</item><!--hydarrion button-->
+        <item name="android:statusBarColor">#B3E5FC</item><!--uda welawa tyna eka login ekt ynkm tik-->
+        <item name="android:navigationBarColor">@color/bg</item><!-- my 4n yata screen color/ login ekt enkm pamani -->
+
+    </style>
+</resources>

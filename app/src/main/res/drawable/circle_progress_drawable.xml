@@ -1,0 +1,23 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background circle -->
+    <item android:id="@android:id/background">
+        <shape android:shape="ring"
+            android:thickness="10dp"
+            android:useLevel="false">
+            <solid android:color="#B3E5FC"/> <!--#92CFFA light purple background -->
+        </shape>
+    </item>
+
+    <!-- Progress circle -->
+    <item android:id="@android:id/progress">
+        <rotate
+            android:fromDegrees="-90"
+            android:toDegrees="270">
+            <shape android:shape="ring"
+                android:thickness="10dp"
+                android:useLevel="true">
+                <solid android:color="#2525E9"/> <!-- purple progress -->
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

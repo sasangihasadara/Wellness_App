@@ -1,0 +1,81 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/secondary"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Logo -->
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/habit"
+            android:layout_gravity="center" />
+
+        <!-- Login title -->
+        <TextView
+            android:text="Sign in"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:textColor="#0F172A"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_gravity="center" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:text="Please sign in to continue"
+            android:textSize="14sp"
+            android:textColor="#475569"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_gravity="center" />
+
+        <!-- Email input -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="24dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg"
+            android:gravity="center_vertical" />
+
+        <!-- Password input -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="16dp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:background="@drawable/edittext_bg"
+            android:gravity="center_vertical" />
+
+        <!-- Login button -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:text="Sign in"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/primary"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="24dp"
+            android:layout_gravity="center" />
+
+
+    </LinearLayout>
+</ScrollView>
